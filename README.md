@@ -2,9 +2,7 @@
 
 [![Blog](https://img.shields.io/badge/Blog-%E3%81%A6%E3%81%8F%E3%81%A6%E3%81%8F%E3%81%B7%E3%82%8C%E3%81%84%E3%81%99-000000?style=flat&logo=rss)](https://murabitoleg.com/)
 [![note](https://img.shields.io/badge/note-shimasan-000000?style=flat&logo=note)](https://note.com/shimasan)
-[![YouTube](https://img.shields.io/badge/YouTube-@shimasan0x00-000000?style=flat&logo=youtube)](https://www.youtube.com/@shimasan0x00)
-[![X](https://img.shields.io/badge/X-@shimasan0x00-000000?style=flat&logo=x)](https://x.com/shimasan0x00)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-shimasan0x00-000000?style=flat)](https://www.linkedin.com/in/shimasan0x00/)
+[![X](https://img.shields.io/badge/@shimasan0x00-000000?style=flat&logo=x&logoColor=white)](https://x.com/shimasan0x00)
 ![Profile views](https://komarev.com/ghpvc/?username=shimasan0x00&color=brightgreen&style=flat-square)
 
 I am a data engineer working in Japan.
@@ -65,3 +63,8 @@ More on my [blog](https://murabitoleg.com/) and [note](https://note.com/shimasan
 ![Contributions in the last year](https://raw.githubusercontent.com/shimasan0x00/shimasan0x00/main/profile-summary-card-output/gotham/0-profile-details.svg)
 ![Top languages by repository](https://raw.githubusercontent.com/shimasan0x00/shimasan0x00/main/profile-summary-card-output/gotham/1-repos-per-language.svg)
 ![Top languages by commit](https://raw.githubusercontent.com/shimasan0x00/shimasan0x00/main/profile-summary-card-output/gotham/2-most-commit-language.svg)
+
+## 🔗 More Links
+
+[![YouTube](https://img.shields.io/badge/YouTube-@shimasan0x00-000000?style=flat&logo=youtube)](https://www.youtube.com/@shimasan0x00)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-shimasan0x00-000000?style=flat)](https://www.linkedin.com/in/shimasan0x00/)
