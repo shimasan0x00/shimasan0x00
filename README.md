@@ -31,7 +31,7 @@ Mostly in Japanese.
 
 - [Connecting Power BI to a Snowflake service user with key-pair authentication](https://murabitoleg.com/powerbi-snowflake-keypair/)
 - [Accessing Claude Code on WSL from an iPhone or iPad](https://murabitoleg.com/remote-wsl-claude-code-ios/)
-- [Super Chat amounts and message length in VTuber streams](https://murabitoleg.com/vtuber-superchat/)
+- [Who defines a VTuber's attributes? An analysis of Twitter follow networks](https://murabitoleg.com/vtuber-attribute/)
 - [How players from different cultures interact through Apex Legends](https://note.com/shimasan/n/n886ae3184ed0)
 - [VTuber subscriber trends as animated charts](https://www.youtube.com/@shimasan0x00) (YouTube)
 
