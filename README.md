@@ -7,7 +7,7 @@
 
 I am a data engineer working in Japan.
 
-In my free time, I enjoy collecting and analyzing social media data (often about VTubers and games), building small developer tools, and playing games 📊🎮
+In my free time, I enjoy collecting and analyzing social media data, building small developer tools, and playing games 📊🎮
 
 ## 🚀 Projects
 
@@ -50,6 +50,7 @@ More on my [blog](https://murabitoleg.com/) and [note](https://note.com/shimasan
 ![AWS](https://img.shields.io/badge/AWS-000000?style=flat)
 ![Azure](https://img.shields.io/badge/Azure-000000?style=flat)
 ![Terraform](https://img.shields.io/badge/Terraform-000000?style=flat&logo=terraform)
+![Terragrunt](https://img.shields.io/badge/Terragrunt-000000?style=flat)
 ![Docker](https://img.shields.io/badge/Docker-000000?style=flat&logo=docker)
 ![Linux](https://img.shields.io/badge/Linux-000000?style=flat&logo=linux)
 
